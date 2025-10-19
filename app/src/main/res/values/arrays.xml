@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Категории ПО для Spinner (соответствуют "категории" основного класса) -->
+    <string-array name="soft_categories">
+        <item>Антивирус</item>
+        <item>Браузер</item>
+        <item>IDE</item>
+        <item>Офис</item>
+        <item>Графика</item>
+        <item>Архиватор</item>
+        <item>Медиа</item>
+    </string-array>
+</resources>

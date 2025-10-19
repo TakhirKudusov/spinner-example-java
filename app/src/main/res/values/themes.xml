@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Главная тема приложения. Наследуемся от Material3 DayNight (это наследник AppCompat через MaterialComponents). -->
+    <style name="Theme.SoftwareList" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Здесь можно настроить цвета/оформление при необходимости -->
+    </style>
+</resources>

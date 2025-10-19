@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LR6_2_Spinner_Software</string>
+    <string name="app_title">ЛР 6_2 — Работа с виджетами (Spinner). Вариант 6: Программное обеспечение</string>
+    <string name="btn_filter">Показать по категории</string>
+    <string name="placeholder_result">Здесь появится список ПО выбранной категории…</string>
+</resources>

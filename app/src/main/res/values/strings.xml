@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LR6_2_Spinner_Software</string>
-    <string name="app_title">ЛР 6_2 — Работа с виджетами (Spinner). Вариант 6: Программное обеспечение</string>
+    <string name="app_name">LR7_1_Intents_Software</string>
+
+    <!-- Заголовки/подписи из ЛР 6_2 -->
+    <string name="app_title">ЛР 6_2 + ЛР 7_1: Категории ПО и интенты</string>
     <string name="btn_filter">Показать по категории</string>
     <string name="placeholder_result">Здесь появится список ПО выбранной категории…</string>
+
+    <!-- Новые кнопки из ЛР 7_1 -->
+    <string name="btn_details">Детали</string>
+    <string name="btn_datetime">Дата / Время</string>
+
+    <!-- Подпись для второй активити -->
+    <string name="details_title">Детали по категории</string>
 </resources>
